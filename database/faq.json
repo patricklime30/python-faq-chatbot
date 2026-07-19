@@ -1,71 +1,71 @@
 [
     {
         "question": "What services does the hospital provide?",
-        "answer": "Our hospital offers a wide range of services, including: \n1.​ Emergency care \n2.​ Inpatient and outpatient services \n3.​ Surgical procedures \n4.​ Diagnostic imaging (X-rays, MRIs, CT scans) \n5.​ Laboratory services \n6.​ Maternity care \n7.​ Rehabilitation services \n8.​ Specialized clinics (cardiology, oncology, pediatrics, etc.)"
+        "answer": "Our hospital offers a wide range of services, including:\nEmergency care\nInpatient and outpatient services\nSurgical procedures\nDiagnostic imaging (X-rays, MRIs, CT scans)\nLaboratory services\nMaternity care\nRehabilitation services\nSpecialized clinics (cardiology, oncology, pediatrics, etc.)"
     },
     {
         "question": "What are the hospital's hours of operation?",
-        "answer": "Our hospital operates 24/7 for emergency services. For outpatient services and clinics, \nhours may vary. Please check our website or call for specific department hours. \n \nAppointments"
+        "answer": "Our hospital operates 24/7 for emergency services. For outpatient services and clinics, hours may vary. Please check our website or call for specific department hours.\n\nAppointments"
     },
     {
         "question": "How can I make an appointment?",
-        "answer": "You can make an appointment by: \n1.​ Calling our main reception desk at (123) 4567 890. \n2.​ Visiting our website and using the online appointment scheduling tool. \n3.​ Contacting the specific department directly."
+        "answer": "You can make an appointment by:\nCalling our main reception desk at (123) 4567 890.\nVisiting our website and using the online appointment scheduling tool.\nContacting the specific department directly."
     },
     {
         "question": "What should I bring to my appointment?",
-        "answer": "Please bring the following items: \n1.​ A valid photo ID. \n2.​ Your insurance card (if applicable). \n3.​ Any relevant medical records or test results. \n4.​ A list of medications you are currently taking."
+        "answer": "Please bring the following items:\nA valid photo ID.\nYour insurance card (if applicable).\nAny relevant medical records or test results.\nA list of medications you are currently taking."
     },
     {
         "question": "Can I change or cancel my appointment?",
-        "answer": "Yes, you can change or cancel your appointment by calling the department where you \nscheduled your appointment. Please provide at least 24 hours' notice if possible. \n \nEmergency Services"
+        "answer": "Yes, you can change or cancel your appointment by calling the department where you scheduled your appointment. Please provide at least 24 hours' notice if possible.\n\nEmergency Services"
     },
     {
         "question": "What should I do in case of a medical emergency?",
-        "answer": "If you are experiencing a medical emergency, please call 911 or go to the nearest \nemergency room immediately. Our emergency department is available 24/7 to provide \nurgent care."
+        "answer": "If you are experiencing a medical emergency, please call 911 or go to the nearest emergency room immediately. Our emergency department is available 24/7 to provide urgent care."
     },
     {
         "question": "What types of emergencies does the hospital handle?",
-        "answer": "Our emergency department handles a wide range of medical emergencies, including but \nnot limited to: \n1.​ Heart attacks \n2.​ Strokes \n3.​ Severe injuries \n4.​ Respiratory distress \n5.​ Allergic reactions \n \nVisiting Information"
+        "answer": "Our emergency department handles a wide range of medical emergencies, including but not limited to:\nHeart attacks\n\nStrokes\nSevere injuries\nRespiratory distress\nAllergic reactions\n\nVisiting Information"
     },
     {
         "question": "What are the hospital's visiting hours?",
-        "answer": "Visiting hours may vary by department. Generally, visiting hours are from 10:00 AM to \n12:00 PM and 16:00 PM to 18:00 PM. Please check with the specific department for any \nrestrictions or special visiting policies."
+        "answer": "Visiting hours may vary by department. Generally, visiting hours are from 10:00 AM to 12:00 PM and 16:00 PM to 18:00 PM. Please check with the specific department for any restrictions or special visiting policies."
     },
     {
         "question": "Are there any visitor restrictions due to health and safety protocols?",
-        "answer": "Yes, visitor restrictions may be in place to ensure the safety of patients and staff. Please \ncheck our website or call for the latest information regarding visitor policies."
+        "answer": "Yes, visitor restrictions may be in place to ensure the safety of patients and staff. Please check our website or call for the latest information regarding visitor policies."
     },
     {
         "question": "Is there a cafeteria or food service available for visitors?",
-        "answer": "Yes, our hospital has a cafeteria located on the 2nd floor, which offers a variety of meal \noptions for visitors and patients. Vending machines are also available in various locations \nthroughout the hospital. \n \nBilling and Insurance"
+        "answer": "Yes, our hospital has a cafeteria located on the 2nd floor, which offers a variety of meal options for visitors and patients. Vending machines are also available in various locations throughout the hospital.\n\nBilling and Insurance"
     },
     {
         "question": "What insurance plans does the hospital accept?",
-        "answer": "We accept a variety of insurance plans. Please contact our billing department at (123) \n4567 890 or visit our website for a list of accepted insurance providers."
+        "answer": "We accept a variety of insurance plans. Please contact our billing department at (123) 4567 890 or visit our website for a list of accepted insurance providers."
     },
     {
         "question": "How can I pay my hospital bill?",
-        "answer": "You can pay your hospital bill by: \n1.​ Visiting our billing office in person. \n2.​ Paying online through our website. \n3.​ Calling our billing department to make a payment over the phone."
+        "answer": "You can pay your hospital bill by:\nVisiting our billing office in person.\nPaying online through our website.\nCalling our billing department to make a payment over the phone."
     },
     {
         "question": "What should I do if I have questions about my bill?",
-        "answer": "If you have questions about your bill, please contact our billing department at (123) 4567 \n890. Our representatives will be happy to assist you. \n \nPatient Rights and Privacy"
+        "answer": "If you have questions about your bill, please contact our billing department at (123) 4567 890. Our representatives will be happy to assist you.\n\nPatient Rights and Privacy"
     },
     {
         "question": "What are my rights as a patient?",
-        "answer": "As a patient, you have the right to: \n1.​ Receive respectful and considerate care. \n2.​ Be informed about your diagnosis and treatment options. \n3.​ Participate in decisions regarding your care. \n4.​ Access your medical records. \n5.​ File a complaint if you feel your rights have been violated."
+        "answer": "As a patient, you have the right to:\nReceive respectful and considerate care.\nBe informed about your diagnosis and treatment options.\nParticipate in decisions regarding your care.\nAccess your medical records.\nFile a complaint if you feel your rights have been violated."
     },
     {
         "question": "What are the hospital's policies regarding patient privacy?",
-        "answer": "We are committed to protecting your privacy and confidentiality. Our hospital follows all \nregulations under the Health Insurance Portability and Accountability Act (HIPAA). For more \ninformation, please refer to our privacy policy on our website. \nFeedback and Complaints"
+        "answer": "We are committed to protecting your privacy and confidentiality. Our hospital follows all regulations under the Health Insurance Portability and Accountability Act (HIPAA). For more information, please refer to our privacy policy on our website.\n\nFeedback and Complaints"
     },
     {
         "question": "How can I provide feedback about my experience at the hospital?",
-        "answer": "We value your feedback! You can provide feedback by: \n1.​ Filling out a patient satisfaction survey available at the hospital or on our website. \n2.​ Contacting our patient relations department at (123) 4567 890."
+        "answer": "We value your feedback! You can provide feedback by:\nFilling out a patient satisfaction survey available at the hospital or on our website.\nContacting our patient relations department at (123) 4567 890."
     },
     {
         "question": "What should I do if I have a complaint?",
-        "answer": "If you have a complaint, please contact our patient relations department at (123) 4567 \n890. We take all complaints seriously and will work to address your concerns."
+        "answer": "If you have a complaint, please contact our patient relations department at (123) 4567 890. We take all complaints seriously and will work to address your concerns."
     },
     {
         "question": "What are your business hours?",

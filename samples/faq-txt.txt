@@ -1,0 +1,44 @@
+Q: What are your business hours?
+A: Our business hours are Monday to Friday, 9:00 AM to 6:00 PM.
+
+Q: How can I reset my password?
+A: Click the 'Forgot Password' link on the login page and follow the instructions sent to your email.
+
+Q: I forgot my password. What should I do?
+A: Use the 'Forgot Password' option on the login page to receive a password reset email.
+   
+Q: How do I change my email address?
+A: Log in to your account, go to Account Settings, and update your email address.
+
+Q: Can I change my username?
+A: Usernames cannot be changed after an account has been created.
+
+Q: How do I contact customer support?
+A: You can contact our customer support team via email at support@example.com or through the Contact Us page.
+
+Q: What payment methods do you accept?
+A: We accept Visa, Mastercard, American Express, and PayPal.
+
+Q: How do I track my order?
+A: Go to My Orders, select your order, and click 'Track Shipment' to view the latest delivery status.
+
+Q: Can I cancel my order?
+A: Yes, orders can be cancelled before they are shipped from our warehouse.
+
+Q: How long does shipping take?
+A: Standard shipping typically takes 3 to 5 business days.
+
+Q: Do you ship internationally?
+A: Yes, we ship to selected countries. Shipping costs and delivery times vary by destination.
+
+Q: What is your return policy?
+A: Products can be returned within 30 days of delivery if they are in their original condition.
+
+Q: How do I request a refund?
+A: Submit a refund request from your order history or contact customer support for assistance.
+
+Q: Why was my payment declined?
+A: Your payment may have been declined by your bank. Please verify your card details or contact your bank.
+
+Q: Is my personal information secure?
+A: Yes, we use industry-standard encryption and security measures to protect your personal information.
